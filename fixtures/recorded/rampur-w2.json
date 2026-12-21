@@ -1,0 +1,358 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "recordedAt": "2026-12-21T05:03:34.045Z",
+  "passes": [
+    {
+      "kind": "attendance",
+      "centre": "Rampur",
+      "dates": [
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-14"
+      ],
+      "rows": [
+        {
+          "name": "Asha K",
+          "marks": [
+            "A",
+            "P",
+            "P",
+            "P",
+            "A",
+            "A"
+          ]
+        },
+        {
+          "name": "Ravi M",
+          "marks": [
+            "P",
+            "P",
+            "P",
+            "P",
+            "A",
+            "P"
+          ]
+        },
+        {
+          "name": "Priyanka S",
+          "marks": [
+            "P",
+            "P",
+            "P",
+            "P",
+            "P",
+            "P"
+          ]
+        },
+        {
+          "name": "Rohit Y",
+          "marks": [
+            "P",
+            "A",
+            "P",
+            "P",
+            "P",
+            "P"
+          ]
+        },
+        {
+          "name": "Kajal D",
+          "marks": [
+            "P",
+            "P",
+            "A",
+            "P",
+            "P",
+            "P"
+          ]
+        },
+        {
+          "name": "Sonu P",
+          "marks": [
+            "P",
+            "P",
+            "A",
+            "P",
+            "P",
+            "P"
+          ]
+        },
+        {
+          "name": "Anjali V",
+          "marks": [
+            "P",
+            "P",
+            "?",
+            "P",
+            "P",
+            "A"
+          ]
+        },
+        {
+          "name": "Deepak R",
+          "marks": [
+            "P",
+            "P",
+            "P",
+            "P",
+            "P",
+            "A"
+          ]
+        },
+        {
+          "name": "Neha T",
+          "marks": [
+            "A",
+            "P",
+            "P",
+            "P",
+            "A",
+            "A"
+          ]
+        },
+        {
+          "name": "Arjun B",
+          "marks": [
+            "P",
+            "P",
+            "P",
+            "P",
+            "P",
+            "P"
+          ]
+        },
+        {
+          "name": "Muskan G",
+          "marks": [
+            "P",
+            "P",
+            "P",
+            "P",
+            "P",
+            "P"
+          ]
+        },
+        {
+          "name": "Vikas L",
+          "marks": [
+            "P",
+            "P",
+            "P",
+            "P",
+            "P",
+            "P"
+          ]
+        },
+        {
+          "name": "Sakshi N",
+          "marks": [
+            "P",
+            "A",
+            "P",
+            "P",
+            "P",
+            "A"
+          ]
+        },
+        {
+          "name": "Aman J",
+          "marks": [
+            "A",
+            "A",
+            "P",
+            "P",
+            "P",
+            "P"
+          ]
+        }
+      ],
+      "totals": [
+        11,
+        11,
+        12,
+        14,
+        11,
+        9
+      ]
+    },
+    {
+      "kind": "attendance",
+      "centre": "Rampur",
+      "dates": [
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-14"
+      ],
+      "rows": [
+        {
+          "name": "Asha K",
+          "marks": [
+            "A",
+            "P",
+            "P",
+            "P",
+            "A",
+            "A"
+          ]
+        },
+        {
+          "name": "Ravi M",
+          "marks": [
+            "P",
+            "P",
+            "P",
+            "P",
+            "A",
+            "P"
+          ]
+        },
+        {
+          "name": "Priyanka S",
+          "marks": [
+            "P",
+            "P",
+            "P",
+            "P",
+            "P",
+            "P"
+          ]
+        },
+        {
+          "name": "Rohit Y",
+          "marks": [
+            "P",
+            "A",
+            "P",
+            "P",
+            "P",
+            "P"
+          ]
+        },
+        {
+          "name": "Kajal D",
+          "marks": [
+            "P",
+            "P",
+            "A",
+            "P",
+            "P",
+            "P"
+          ]
+        },
+        {
+          "name": "Sonu P",
+          "marks": [
+            "P",
+            "P",
+            "A",
+            "P",
+            "P",
+            "P"
+          ]
+        },
+        {
+          "name": "Anjali V",
+          "marks": [
+            "P",
+            "P",
+            "?",
+            "P",
+            "P",
+            "A"
+          ]
+        },
+        {
+          "name": "Deepak R",
+          "marks": [
+            "P",
+            "P",
+            "P",
+            "P",
+            "P",
+            "A"
+          ]
+        },
+        {
+          "name": "Neha T",
+          "marks": [
+            "A",
+            "P",
+            "P",
+            "P",
+            "A",
+            "A"
+          ]
+        },
+        {
+          "name": "Arjun B",
+          "marks": [
+            "P",
+            "P",
+            "P",
+            "P",
+            "P",
+            "P"
+          ]
+        },
+        {
+          "name": "Muskan G",
+          "marks": [
+            "P",
+            "P",
+            "P",
+            "P",
+            "P",
+            "P"
+          ]
+        },
+        {
+          "name": "Vikas L",
+          "marks": [
+            "P",
+            "P",
+            "P",
+            "P",
+            "P",
+            "P"
+          ]
+        },
+        {
+          "name": "Sakshi N",
+          "marks": [
+            "P",
+            "A",
+            "P",
+            "P",
+            "P",
+            "A"
+          ]
+        },
+        {
+          "name": "Aman J",
+          "marks": [
+            "A",
+            "A",
+            "P",
+            "P",
+            "P",
+            "P"
+          ]
+        }
+      ],
+      "totals": [
+        11,
+        11,
+        12,
+        14,
+        11,
+        9
+      ]
+    }
+  ]
+}

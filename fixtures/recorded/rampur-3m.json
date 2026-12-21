@@ -1,0 +1,132 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "recordedAt": "2026-12-21T05:03:32.949Z",
+  "passes": [
+    {
+      "kind": "reading",
+      "centre": "Rampur",
+      "date": "2026-12-01",
+      "rows": [
+        {
+          "name": "Asha K",
+          "level": "Word"
+        },
+        {
+          "name": "Ravi M",
+          "level": "Letter"
+        },
+        {
+          "name": "Priyanka S",
+          "level": "Paragraph"
+        },
+        {
+          "name": "Rohit Y",
+          "level": "Word"
+        },
+        {
+          "name": "Kajal D",
+          "level": "Letter"
+        },
+        {
+          "name": "Sonu P",
+          "level": "Letter"
+        },
+        {
+          "name": "Anjali V",
+          "level": "Story"
+        },
+        {
+          "name": "Deepak R",
+          "level": "Word"
+        },
+        {
+          "name": "Neha T",
+          "level": "Word"
+        },
+        {
+          "name": "Arjun B",
+          "level": "Story"
+        },
+        {
+          "name": "Muskan G",
+          "level": "Word"
+        },
+        {
+          "name": "Vikas L",
+          "level": "Beginner"
+        },
+        {
+          "name": "Sakshi N",
+          "level": "Paragraph"
+        },
+        {
+          "name": "Aman J",
+          "level": "Word"
+        }
+      ]
+    },
+    {
+      "kind": "reading",
+      "centre": "Rampur",
+      "date": "2026-12-01",
+      "rows": [
+        {
+          "name": "Asha K",
+          "level": "Word"
+        },
+        {
+          "name": "Ravi M",
+          "level": "Letter"
+        },
+        {
+          "name": "Priyanka S",
+          "level": "Paragraph"
+        },
+        {
+          "name": "Rohit Y",
+          "level": "Word"
+        },
+        {
+          "name": "Kajal D",
+          "level": "Letter"
+        },
+        {
+          "name": "Sonu P",
+          "level": "Letter"
+        },
+        {
+          "name": "Anjali V",
+          "level": "Story"
+        },
+        {
+          "name": "Deepak R",
+          "level": "Word"
+        },
+        {
+          "name": "Neha T",
+          "level": "Word"
+        },
+        {
+          "name": "Arjun B",
+          "level": "Story"
+        },
+        {
+          "name": "Muskan G",
+          "level": "Word"
+        },
+        {
+          "name": "Vikas L",
+          "level": "Beginner"
+        },
+        {
+          "name": "Sakshi N",
+          "level": "Paragraph"
+        },
+        {
+          "name": "Aman J",
+          "level": "Word"
+        }
+      ]
+    }
+  ]
+}

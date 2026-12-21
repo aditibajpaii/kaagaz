@@ -1,0 +1,6 @@
+.sheet {
+  background: var(--sheet);
+  border: var(--line) solid var(--hairline);
+  border-radius: var(--radius);
+  box-shadow: var(--lift);
+}

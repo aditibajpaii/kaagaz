@@ -1,0 +1,39 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+
+.mark {
+  flex: none;
+  width: 1.25rem;
+  height: 1.5rem;
+  overflow: visible;
+  fill: var(--ink);
+  transform-origin: center;
+  transition: transform 0.3s var(--ease);
+}
+.fold {
+  fill: var(--ink-soft);
+}
+.rules {
+  fill: none;
+  stroke: var(--desk);
+  stroke-width: 1.25;
+}
+.cell {
+  fill: var(--highlighter);
+}
+
+.word {
+  font-size: var(--fs-21);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+@media (hover: hover) {
+  :hover > .logo .mark {
+    transform: rotate(-8deg);
+  }
+}

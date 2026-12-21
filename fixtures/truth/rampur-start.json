@@ -1,0 +1,67 @@
+{
+  "file": "rampur-start.jpg",
+  "kind": "reading",
+  "centre": "Rampur",
+  "facilitator": "Sunita",
+  "round": "start",
+  "date": "2026-09-01",
+  "rows": [
+    {
+      "name": "Asha K",
+      "level": "Letter"
+    },
+    {
+      "name": "Ravi M",
+      "level": "Beginner"
+    },
+    {
+      "name": "Priyanka S",
+      "level": "Word"
+    },
+    {
+      "name": "Rohit Y",
+      "level": "Letter"
+    },
+    {
+      "name": "Kajal D",
+      "level": "Beginner"
+    },
+    {
+      "name": "Sonu P",
+      "level": "Letter"
+    },
+    {
+      "name": "Anjali V",
+      "level": "Word"
+    },
+    {
+      "name": "Deepak R",
+      "level": "Beginner"
+    },
+    {
+      "name": "Neha T",
+      "level": "Letter"
+    },
+    {
+      "name": "Arjun B",
+      "level": "Paragraph"
+    },
+    {
+      "name": "Muskan G",
+      "level": "Letter"
+    },
+    {
+      "name": "Vikas L",
+      "level": "Beginner"
+    },
+    {
+      "name": "Sakshi N",
+      "level": "Word"
+    },
+    {
+      "name": "Aman J",
+      "level": "Letter"
+    }
+  ],
+  "planted": []
+}

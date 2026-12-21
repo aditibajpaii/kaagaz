@@ -1,0 +1,56 @@
+:root {
+  --desk: #d3ecfb;
+  --sheet: #ffffff;
+  --ink: #000000;
+  --highlighter: #ffe55c;
+  --held: #c3202f;
+  --cleared: #0e6b50;
+  --hairline: rgb(0 0 0 / 0.16);
+  --rule: color-mix(in srgb, var(--ink) 9%, transparent);
+  --tint: color-mix(in srgb, var(--ink) 3%, var(--sheet));
+  --desk-deep: color-mix(in srgb, var(--ink) 6%, var(--desk));
+  --ink-soft: color-mix(in srgb, var(--ink) 78%, var(--desk));
+
+  --sans: var(--font-geist), system-ui, sans-serif;
+  --serif: var(--font-newsreader), Georgia, serif;
+
+  --fs-12: 0.75rem;
+  --fs-13: 0.8125rem;
+  --fs-15: 0.9375rem;
+  --fs-16: 1rem;
+  --fs-17: 1.0625rem;
+  --fs-18: 1.125rem;
+  --fs-21: 1.3125rem;
+  --fs-28: 1.75rem;
+  --fs-36: 2.25rem;
+  --fs-48: 3rem;
+  --fs-title: clamp(2rem, 1.5rem + 1.6vw, 2.75rem);
+  --fs-display: clamp(2.75rem, 1.6rem + 4.2vw, 4.75rem);
+
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 3rem;
+  --s-8: 4rem;
+  --s-9: 6rem;
+
+  --frame: 84rem;
+  --gutter: clamp(1rem, 4vw, 2.5rem);
+  --edge: max(var(--gutter), calc(50% - var(--frame) / 2 + var(--gutter)));
+  --nav: 4rem;
+
+  --radius: 0;
+  --tap: 2.75rem;
+  --measure: 75ch;
+  --line: 0.0625rem;
+
+  --focus: 0.125rem solid var(--ink);
+  --focus-offset: 0.125rem;
+
+  --lift: 0 0.0625rem 0.125rem color-mix(in srgb, var(--ink) 5%, transparent),
+    0 0.75rem 1.5rem -0.75rem color-mix(in srgb, var(--ink) 18%, transparent);
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}

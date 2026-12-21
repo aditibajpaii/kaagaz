@@ -1,0 +1,202 @@
+{
+  "file": "khajuri-w2.jpg",
+  "kind": "attendance",
+  "centre": "Khajuri",
+  "facilitator": "Meena",
+  "week": 2,
+  "dates": [
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-14"
+  ],
+  "rows": [
+    {
+      "name": "Rani C",
+      "marks": [
+        "P",
+        "P",
+        "A",
+        "A",
+        "P",
+        "A"
+      ]
+    },
+    {
+      "name": "Suraj K",
+      "marks": [
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ]
+    },
+    {
+      "name": "Komal P",
+      "marks": [
+        "P",
+        "P",
+        "P",
+        "P",
+        "A",
+        "A"
+      ]
+    },
+    {
+      "name": "Golu S",
+      "marks": [
+        "A",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ]
+    },
+    {
+      "name": "Shivani M",
+      "marks": [
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ]
+    },
+    {
+      "name": "Rahul D",
+      "marks": [
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "A"
+      ]
+    },
+    {
+      "name": "Nisha Y",
+      "marks": [
+        "P",
+        "A",
+        "A",
+        "P",
+        "P",
+        "P"
+      ]
+    },
+    {
+      "name": "Ankit R",
+      "marks": [
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ]
+    },
+    {
+      "name": "Khushi B",
+      "marks": [
+        "P",
+        "A",
+        "P",
+        "P",
+        "P",
+        "P"
+      ]
+    },
+    {
+      "name": "Manish T",
+      "marks": [
+        "P",
+        "P",
+        "A",
+        "P",
+        "A",
+        "P"
+      ]
+    },
+    {
+      "name": "Radha G",
+      "marks": [
+        "P",
+        "P",
+        "A",
+        "P",
+        "P",
+        "P"
+      ]
+    },
+    {
+      "name": "Sunil V",
+      "marks": [
+        "A",
+        "P",
+        "P",
+        "A",
+        "P",
+        "P"
+      ]
+    },
+    {
+      "name": "Babli N",
+      "marks": [
+        "P",
+        "P",
+        "A",
+        "P",
+        "A",
+        "P"
+      ]
+    },
+    {
+      "name": "Kiran L",
+      "marks": [
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "A"
+      ]
+    },
+    {
+      "name": "Raju A",
+      "marks": [
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ]
+    },
+    {
+      "name": "Preeti H",
+      "marks": [
+        "P",
+        "P",
+        "A",
+        "P",
+        "P",
+        "P"
+      ]
+    }
+  ],
+  "totals": [
+    14,
+    14,
+    10,
+    14,
+    13,
+    12
+  ],
+  "planted": []
+}

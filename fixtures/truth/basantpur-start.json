@@ -1,0 +1,59 @@
+{
+  "file": "basantpur-start.jpg",
+  "kind": "reading",
+  "centre": "Basantpur",
+  "facilitator": "Pooja",
+  "round": "start",
+  "date": "2026-09-01",
+  "rows": [
+    {
+      "name": "Geeta S",
+      "level": "Letter"
+    },
+    {
+      "name": "Mohan K",
+      "level": "Beginner"
+    },
+    {
+      "name": "Sapna R",
+      "level": "Word"
+    },
+    {
+      "name": "Ajay P",
+      "level": "Letter"
+    },
+    {
+      "name": "Laxmi D",
+      "level": "Beginner"
+    },
+    {
+      "name": "Rinku Y",
+      "level": "Paragraph"
+    },
+    {
+      "name": "Seema T",
+      "level": "Letter"
+    },
+    {
+      "name": "Bablu M",
+      "level": "Beginner"
+    },
+    {
+      "name": "Kavita J",
+      "level": "Word"
+    },
+    {
+      "name": "Sachin B",
+      "level": "Letter"
+    },
+    {
+      "name": "Mamta G",
+      "level": "Story"
+    },
+    {
+      "name": "Pintu V",
+      "level": "Beginner"
+    }
+  ],
+  "planted": []
+}

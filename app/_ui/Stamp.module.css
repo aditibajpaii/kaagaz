@@ -1,0 +1,43 @@
+.slot {
+  display: inline-block;
+}
+
+.stamp {
+  display: inline-block;
+  padding: 0.3125rem 0.625rem;
+  border: 0.125rem solid currentColor;
+  border-radius: var(--radius);
+  outline: var(--line) solid currentColor;
+  outline-offset: 0.125rem;
+  font-size: var(--fs-13);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  white-space: nowrap;
+  opacity: 0.94;
+  mix-blend-mode: multiply;
+  rotate: -4deg;
+  animation: land 0.35s var(--ease);
+}
+
+.held {
+  color: var(--held);
+}
+.cleared {
+  color: var(--cleared);
+}
+
+@keyframes land {
+  from {
+    opacity: 0;
+    scale: 1.12;
+    rotate: -9deg;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stamp {
+    animation: none;
+  }
+}

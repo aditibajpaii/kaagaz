@@ -1,0 +1,63 @@
+{
+  "file": "khajuri-start.jpg",
+  "kind": "reading",
+  "centre": "Khajuri",
+  "facilitator": "Meena",
+  "round": "start",
+  "date": "2026-09-01",
+  "rows": [
+    {
+      "name": "Rani C",
+      "level": "Letter"
+    },
+    {
+      "name": "Suraj K",
+      "level": "Beginner"
+    },
+    {
+      "name": "Komal P",
+      "level": "Word"
+    },
+    {
+      "name": "Golu S",
+      "level": "Letter"
+    },
+    {
+      "name": "Shivani M",
+      "level": "Beginner"
+    },
+    {
+      "name": "Rahul D",
+      "level": "Letter"
+    },
+    {
+      "name": "Nisha Y",
+      "level": "Word"
+    },
+    {
+      "name": "Ankit R",
+      "level": "Beginner"
+    },
+    {
+      "name": "Khushi B",
+      "level": "Letter"
+    },
+    {
+      "name": "Manish T",
+      "level": "Paragraph"
+    },
+    {
+      "name": "Radha G",
+      "level": "Beginner"
+    },
+    {
+      "name": "Sunil V",
+      "level": "Letter"
+    },
+    {
+      "name": "Babli N",
+      "level": "Word"
+    }
+  ],
+  "planted": []
+}

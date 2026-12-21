@@ -1,0 +1,67 @@
+{
+  "file": "rampur-3m.jpg",
+  "kind": "reading",
+  "centre": "Rampur",
+  "facilitator": "Sunita",
+  "round": "three-month",
+  "date": "2026-12-01",
+  "rows": [
+    {
+      "name": "Asha K",
+      "level": "Word"
+    },
+    {
+      "name": "Ravi M",
+      "level": "Letter"
+    },
+    {
+      "name": "Priyanka S",
+      "level": "Paragraph"
+    },
+    {
+      "name": "Rohit Y",
+      "level": "Word"
+    },
+    {
+      "name": "Kajal D",
+      "level": "Letter"
+    },
+    {
+      "name": "Sonu P",
+      "level": "Letter"
+    },
+    {
+      "name": "Anjali V",
+      "level": "Story"
+    },
+    {
+      "name": "Deepak R",
+      "level": "Word"
+    },
+    {
+      "name": "Neha T",
+      "level": "Word"
+    },
+    {
+      "name": "Arjun B",
+      "level": "Story"
+    },
+    {
+      "name": "Muskan G",
+      "level": "Word"
+    },
+    {
+      "name": "Vikas L",
+      "level": "Beginner"
+    },
+    {
+      "name": "Sakshi N",
+      "level": "Paragraph"
+    },
+    {
+      "name": "Aman J",
+      "level": "Word"
+    }
+  ],
+  "planted": []
+}
